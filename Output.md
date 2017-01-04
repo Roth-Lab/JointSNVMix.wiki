@@ -1,6 +1,6 @@
 #Output of the `classify` command
 
-# Introduction #
+# Introduction
 All subcommands of classify produce a file with a standard format. This is a tab delimited file with a header for each column.
 
 The file will look like the following
